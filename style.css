@@ -162,10 +162,15 @@ ul, ol { padding: 0; list-style: none; }
 
 /* ---------- Why / Profile ---------- */
 .why__body p + p { margin-top: 1.2em; }
+.why__img { margin: 0 0 32px; }
+.why__img img { width: 100%; height: auto; display: block; }
+.why__img figcaption { font-size: 11px; color: var(--muted); margin-top: 6px; }
+.profile__body > p:not(.profile__name):not(.profile__role) + p { margin-top: 1em; }
+.profile__sub { margin: 36px 0 12px; font-size: 18px; color: var(--sage); }
 .why__body p, .profile__text { color: var(--text); }
 .profile__name { font-size: 26px; font-weight: 700; }
 .profile__name span { font-size: 13px; color: var(--sub-text); margin-left: 12px; font-weight: 500; }
-.profile__role { color: var(--sage); font-weight: 700; margin: 4px 0 16px; }
+.profile__role { color: var(--sage); font-weight: 700; margin: 4px 0 20px; }
 .profile__text { margin-top: 24px; padding: 20px; border: var(--line-thin) dashed var(--sub-text); color: var(--sub-text); }
 
 /* ---------- FAQ ---------- */
