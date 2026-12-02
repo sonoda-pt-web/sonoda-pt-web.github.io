@@ -142,6 +142,15 @@ ul, ol { padding: 0; list-style: none; }
 .price-main__name { margin-top: 16px; font-size: 18px; }
 .price-main__price { font-family: var(--sub); font-weight: 800; font-size: clamp(48px, 15vw, 80px); line-height: 1.1; letter-spacing: -.01em; }
 .price-main__price span { font-size: 18px; margin-left: 4px; }
+.price-rows { margin-top: 16px; }
+.price-rows li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 0; border-bottom: var(--line-thin) solid rgba(29, 32, 38, .25); }
+.price-rows b { display: block; font-size: 17px; }
+.price-rows small { display: block; font-size: 12px; line-height: 1.6; }
+.price-rows p { text-align: right; white-space: nowrap; }
+.price-rows s { display: block; font-size: 13px; opacity: .7; }
+.price-rows strong { font-family: var(--sub); font-weight: 800; font-size: clamp(26px, 7.5vw, 40px); line-height: 1.1; }
+.price-rows strong span { font-size: 14px; margin-left: 2px; }
+.price-main__note { margin-top: 14px; font-size: 12px; line-height: 1.8; }
 .price-main__cols { margin-top: 24px; display: grid; gap: 20px; border-top: var(--line) solid var(--ink); padding-top: 20px; }
 .price-main__sub { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
 .dot-list li { position: relative; padding-left: 18px; font-size: 15px; }
