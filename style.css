@@ -242,7 +242,7 @@ ul, ol { padding: 0; list-style: none; }
   .price-main { padding: 48px; }
   .price-main__cols { grid-template-columns: 1fr 1fr; }
   .plan-grid { grid-template-columns: 1fr 1fr; }
-  .flow-list { grid-template-columns: repeat(4, 1fr); }
+  .flow-list { grid-template-columns: repeat(5, 1fr); }
   .why, .profile { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; align-items: start; }
   .cta__buttons { flex-direction: row; max-width: none; }
   .sticky-cta { display: none; }
